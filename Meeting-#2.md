@@ -1,3 +1,4 @@
+15/04/2018
 # Moisei
 - Writing the report from previous semester
 - Started to rewrite algorithm in new language (JS)
