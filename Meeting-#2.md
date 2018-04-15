@@ -31,4 +31,10 @@
 ### To Do
 - Upload Initial layout of GUI to a working website
 # Roey
-...
+- Writing the report from previous semester
+- Built a basic website using Angular + node.js + Express
+- Worked with Raphael on DB + website integration using Azure
+- Deployed the website using Azure
+### To Do
+- Continue working on website and the calendar
+- Learn how to utilize the different frameworks effectively
