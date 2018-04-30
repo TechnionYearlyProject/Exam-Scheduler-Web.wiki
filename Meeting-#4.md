@@ -4,9 +4,10 @@
 ### To Do
 - continue the transition to javascript and adding option to offer number of schedules.
 # Rephael
-- 
+- Started to define API to query the database via server.
 ### To Do
-- 
+- Finish the API for schedules and courses
+- Add requests validation and better error handling
 # Tal
 - tried to figure if gwt library could help us (it didnt)
 - learned javascript and HTML
