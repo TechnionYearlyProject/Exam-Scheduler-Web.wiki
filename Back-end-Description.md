@@ -40,4 +40,5 @@ In order to ensure correct functionality of our app, we defined a user managemen
 * The server checks that username exists, and that password matches.
 * If username and password are valid, the server generate a token and reply it to the user. Else, it will reply an empty token.
 * The token is saved in user's cookies.
+
 Then, user must provide token when sending a request to the server. Most of the routes of the server checks that the token is valid: If authentication fails, the API routes will return an empty response with an error message, and the Website routes will redirect the user to the login screen.
