@@ -41,4 +41,6 @@ In order to ensure correct functionality of our app, we defined a user managemen
 * If username and password are valid, the server generate a token and reply it to the user. Else, it will reply an empty token.
 * The token is saved in user's cookies.
 
-Then, user must provide token when sending a request to the server. Most of the routes of the server checks that the token is valid: If authentication fails, the API routes will return an empty response with an error message, and the Website routes will redirect the user to the login screen.
+Then, user must provide token when sending a request to the server. Most of the routes of the server checks that the token is valid with the `verify_token` and `verify_token_front` functions: If authentication fails, the API routes will return an empty response with an error message, and the Website routes will redirect the user to the login screen.
+
+Some of the route can't be available to all users, such as Faculty creation, and must be restricted to the Administrator only. To ensure admin authentication, those routes do another check on the token sent by the user in the function `verify_admin` and `verify_admin_front` functions: If the name of the username is "Administrator", the user is allowed to perform the request. Else, the server send an empty request with an error message, and the Website routes will redirect to the scheduler screen.
