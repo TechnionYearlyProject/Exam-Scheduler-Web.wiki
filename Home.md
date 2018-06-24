@@ -1,2 +1,3 @@
 Welcome to the Exam-Scheduler-Web wiki! 
-address: https://examscheduler.azurewebsites.net/
+
+Link to the hosted web application [here](https://exam-scheduler-web.herokuapp.com/).
