@@ -3,6 +3,8 @@
 ### Developer Manual
 * [[Back end Technology]]
 * [[Back end Description]]
+* [[Front end Description]]
+
 ### Meetings
 * [[Meeting #2]]
 * [[Meeting #3]]
