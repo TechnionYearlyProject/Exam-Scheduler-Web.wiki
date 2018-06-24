@@ -1,8 +1,6 @@
 # Frond end directory
  Project main directories are:
 
-
-
 ### 1.src   
 *       --> cnflcts_mdl.html - handles course conflicts modal.
 *       --> crs_mng_mdl.html - handles course managment modal.
@@ -33,5 +31,7 @@
 *           --> models - folder with all model for the db entities.
 *           --> routes - folder with all request api to db.
 
+For further developing purposes, files schedule.html and funcs.js are the key.
+For specific patch the each file represent an element in our system.
  
 
